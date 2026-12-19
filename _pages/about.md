@@ -62,7 +62,7 @@ Prof. Junxian He also previously advised me during my undergraduate studies at S
 6. **Composing Parameter-Efficient Modules with Arithmetic Operations** (2023) — NeurIPS 2023
    - Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He
 
-The full publication list with citation metadata is also available on the [Publications](/publications/) page.
+The full publication list with citation metadata is also available on the [Publications]({{ '/publications/' | relative_url }}) page.
 
 ## Contact
 
